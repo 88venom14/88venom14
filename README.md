@@ -1,4 +1,6 @@
-## Hi there 👋
+## だってばよ
+<img width="594" height="341" alt="Untitled31_20230722021025" src="https://github.com/user-attachments/assets/b82eb7eb-8102-4a27-940c-88322b611f40" />
+
 
 <!--
 **88venom14/88venom14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
